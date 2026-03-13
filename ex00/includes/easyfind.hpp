@@ -6,12 +6,12 @@
 /*   By: miltavar <miltavar@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/29 13:32:36 by miltavar          #+#    #+#             */
-/*   Updated: 2026/02/09 17:04:31 by miltavar         ###   ########.fr       */
+/*   Updated: 2026/03/13 11:36:57 by miltavar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef EASYFIND_HPP
-#define EASYFINE_HPP
+#define EASYFIND_HPP
 
 #include <iostream>
 #include <algorithm>
